@@ -1,0 +1,130 @@
+:root{
+  --bg-light: #f5f7fb;
+  --text-light: #111;
+  --bg-dark: #121212;
+  --text-dark: #eaeaea;
+  --accent: #4f46e5;
+  --card-light: #ffffff;
+  --card-dark: #1e1e1e;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: var(--bg-light);
+  color: var(--text-light);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: var(--bg-dark);
+  color: var(--text-dark);
+}
+
+h1 {
+  color: var(--accent);
+}
+
+.app-header {
+  margin-bottom: 20px;
+}
+
+.theme-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+input,
+button {
+  padding: 10px;
+  margin: 6px 0;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+body.dark input,
+body.dark button {
+  background: #222;
+  color: #eee;
+  border-color: #444;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#response {
+  background: var(--card-light);
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+  white-space: pre-wrap;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  line-height: 1.6;
+  font-size: 16px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+
+body.dark #response {
+  background: var(--card-dark);
+  color: var(--text-dark);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Headings inside the card */
+#response h3 {
+  margin-top: 15px;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+/* Highlight numbers in calculation */
+#response p {
+  margin-bottom: 10px;
+}
+
+/* highlight digits in calculations */
+#response p strong, 
+#response li strong {
+  color: #ff5722; /* orange for numbers */
+}
+
+/* Lists inside response */
+#response ul, #response ol {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+#response a {
+  color: #4ea3ff;
+  text-decoration: underline;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+a {
+  color: #4ea3ff;
+  text-decoration: none;
+}
+.theme-switch input[type="checkbox"] {
+  margin-right: 10px;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}

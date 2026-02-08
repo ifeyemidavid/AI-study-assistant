@@ -1,0 +1,16 @@
+pycache/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+VS Code
+.vscode/
+Logs
+
+*.log
+
+OS files
+
+Thumbs.db
